@@ -1,0 +1,203 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "kduque@entegro.ie",
+      "password": "111124@e",
+      "firstName": "Kean",
+      "lastName": "Duque",
+      "createdAt": "2025-01-15T08:30:00Z",
+      "lastLogin": "2025-04-12T14:45:22Z"
+    },
+    {
+      "id": 2,
+      "email": "eelmido@entegro.ie",
+      "password": "password123",
+      "firstName": "Erano",
+      "lastName": "Elmido",
+      "createdAt": "2025-02-03T11:20:00Z",
+      "lastLogin": "2025-04-13T09:12:37Z"
+    },
+    {
+      "id": 3,
+      "email": "lkehoe@entegro.com",
+      "password": "N5iZr7LV#BxEm!",
+      "firstName": "Liam",
+      "lastName": "Kehoe",
+      "createdAt": "2025-04-17T14:20:00Z",
+      "lastLogin": "2025-04-13T09:12:37Z"
+    },
+    {
+      "id": 4,
+      "email": "cdalton@entegro.com",
+      "password": "entegro4vBt&",
+      "firstName": "Colin",
+      "lastName": "Dalton",
+      "createdAt": "2025-04-22T11:20:00Z",
+      "lastLogin": "2025-04-13T09:12:37Z"
+    },
+    {
+      "id": 5,
+      "email": "hagarwal@entegro.ie",
+      "password": "entegroVc6&l",
+      "firstName": "Hardik",
+      "lastName": "Agarwal",
+      "createdAt": "2025-04-22T11:20:00Z",
+      "lastLogin": "2025-04-13T09:12:37Z"
+    },
+    {
+      "id": 6,
+      "email": "ehsmith@entegro.ie",
+      "password": "fL8#L6Sdaq",
+      "firstName": "Emma Hyland",
+      "lastName": "Smith",
+      "createdAt": "2025-05-29T11:20:00Z",
+      "lastLogin": "2025-05-13T09:12:37Z"
+    },
+
+    {
+      "id": 7,
+      "email": "vkarade@entegro.ie",
+      "password": "Kj#9mP$vN2xQ",
+      "firstName": "Vidita",
+      "lastName": "Karade",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 8,
+      "email": "pkerr@entegro.ie",
+      "password": "7tR$mB3zL&pW",
+      "firstName": "Paddy",
+      "lastName": "Kerr",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 9,
+      "email": "ghunt@entegro.ie",
+      "password": "X4vN#kT8qL2j",
+      "firstName": "Gerard",
+      "lastName": "Hunt",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 10,
+      "email": "rkelly@entegro.ie",
+      "password": "Zm9#pJ5wY$xK",
+      "firstName": "Robert",
+      "lastName": "Kelly",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 11,
+      "email": "rhickey@entegro.ie",
+      "password": "Q3nL$vM7tR2y",
+      "firstName": "Robert",
+      "lastName": "Hickey",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 12,
+      "email": "pranjbar@entegro.ie",
+      "password": "B6kT#jN4mP$v",
+      "firstName": "Pooria",
+      "lastName": "Ranjbar",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 13,
+      "email": "vcaespique@entegro.ie",
+      "password": "W2xQ#zL9tR$m",
+      "firstName": "Van Carlo",
+      "lastName": "Caespique",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 14,
+      "email": "chogan@entegro.ie",
+      "password": "Y5pJ#vN3kT$x",
+      "firstName": "Chloe",
+      "lastName": "Hogan",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 15,
+      "email": "jimmurphy@entegro.com",
+      "password": "L8mB#qT6wY$z",
+      "firstName": "Jim",
+      "lastName": "Murphy",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 16,
+      "email": "radino@entegro.ie",
+      "password": "N4vK#jP9tR2m",
+      "firstName": "Roxanne",
+      "lastName": "Adino",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 17,
+      "email": "jmulhall@entegro.ie",
+      "password": "T7xQ#zL5mB$v",
+      "firstName": "John",
+      "lastName": "Mulhall",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 18,
+      "email": "gmcgrath@entegro.ie",
+      "password": "P3kT#vN8wY$j",
+      "firstName": "Gary",
+      "lastName": "McGrath",
+      "createdAt": "2025-06-10T14:53:00Z",
+      "lastLogin": "2025-06-10T14:53:00Z"
+    },
+    {
+      "id": 19,
+      "email": "gmckernan@entegro.com",
+      "password": "gmck3r3nt3gr0",
+      "firstName": "Grainne",
+      "lastName": "Mckernan",
+      "createdAt": "2025-07-08T14:53:00Z",
+      "lastLogin": "2025-07-08T14:53:00Z"
+    },
+    {
+      "id": 20,
+      "email": "kkappen@entegro.ie",
+      "password": "kkappen3nt3gr0",
+      "firstName": "Kurian",
+      "lastName": "Kappen",
+      "createdAt": "2025-08-13T14:53:00Z",
+      "lastLogin": "2025-08-13T14:53:00Z"
+    },
+    {
+      "id": 21,
+      "email": "arthurbryzek@entegro.ie",
+      "password": "arthurbry3nt3gr0",
+      "firstName": "Arthur",
+      "lastName": "Bryzek",
+      "createdAt": "2025-08-15T15:06:00Z",
+      "lastLogin": "2025-08-15T15:06:00Z"
+    },
+    {
+      "id": 22,
+      "email": "lmcnally@entegro.com",
+      "password": "lmcnally3nt3gr0",
+      "firstName": "Luke",
+      "lastName": "McNally",
+      "createdAt": "2025-09-29T15:06:00Z",
+      "lastLogin": "2025-09-29T15:06:00Z"
+    }
+  ]
+}
