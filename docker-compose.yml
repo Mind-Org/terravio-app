@@ -1,0 +1,19 @@
+services:
+  terravio-frontend-prod:
+    container_name: terravio-frontend-prod
+    working_dir: /usr/src/app
+    build: ./client
+    image: terravio-frontend-prod:1.0
+    volumes:
+      - ./client:/usr/src/app
+      - /usr/src/app/node_modules
+    tty: true
+    ports:
+      - "3052:80"
+    env_file:
+      - ./client/.env
+    networks:
+      - server-network
+networks:
+  server-network:
+    driver: bridge

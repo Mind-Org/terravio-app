@@ -130,11 +130,11 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
-docker-compose.yml
-client/.env
-server/.env
-client/Dockerfile
-client/vite.config.js
-client/bundle-report.html
-client/.env.production
+# docker-compose.yml
+# client/.env
+# server/.env
+# client/Dockerfile
+# client/vite.config.js
+# client/bundle-report.html
+# client/.env.production
 .vercel
