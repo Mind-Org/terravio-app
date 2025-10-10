@@ -8,7 +8,7 @@ const StyledPagination = styled.div`
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: var(--color-grey-50);
+  background-color: var(--color-blue-100);
 `;
 
 const P = styled.p`
@@ -25,7 +25,7 @@ const Buttons = styled.div`
 
 const PaginationButton = styled.button`
   background-color: ${(props) =>
-    props.active ? " var(--color-brand-600)" : "var(--color-grey-50)"};
+    props.active ? " var(--color-brand-600)" : "var(--color-blue-100)"};
   color: ${(props) => (props.active ? " var(--color-brand-50)" : "inherit")};
   border: none;
   border-radius: var(--border-radius-sm);

@@ -118,7 +118,23 @@ const PageWrapper = styled.div`
   align-items: center;
   height: 100vh;
   margin: 0;
-  background-color: var(--color-grey-50);
+
+  background-color: #2f5597;
+  background-image: url("/terravio_bg2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+  z-index: 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(47, 85, 151, 0.5);
+    z-index: -1;
+  }
 `;
 
 const Container = styled.div`

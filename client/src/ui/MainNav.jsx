@@ -13,7 +13,7 @@ const NavContainer = styled.nav`
   padding-left: 0rem;
   padding-bottom: 0rem;
   border-top-right-radius: 10px;
-  background-color: var(--color-grey-50);
+  background-color: var(--color-blue-100);
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -21,8 +21,8 @@ const NavContainer = styled.nav`
 
   background: linear-gradient(
     to right,
-    var(--color-entegro-900),
-    var(--color-vm-color)
+    var(--color-blue-400),
+    var(--color-blue-900)
   );
 
   background-clip: padding-box;
@@ -38,7 +38,7 @@ const NavList = styled.ul`
   gap: 0.8rem;
   padding: 1.5rem 2.4rem;
   border-top-right-radius: 10px;
-  background-color: var(--color-grey-50);
+  background-color: var(--color-blue-100);
   flex: 1;
   min-height: 0;
 `;
@@ -61,8 +61,8 @@ const StyledNavLink = styled(NavLink)`
   &:active,
   &.active:link,
   &.active:visited {
-    color: var(--color-entegro-900);
-    background-color: var(--color-grey-50);
+    color: var(--color-blue-900);
+    background-color: var(--color-blue-100);
     border-radius: var(--border-radius-sm);
   }
 
@@ -77,7 +77,7 @@ const StyledNavLink = styled(NavLink)`
   &:active svg,
   &.active:link svg,
   &.active:visited svg {
-    color: var(--color-entegro-900);
+    color: var(--color-blue-900);
   }
 `;
 

@@ -5,7 +5,7 @@ const BtnDefault = styled.button`
   border: none;
   border-radius: var(--border-radius-sm);
   font-size: 1.8rem;
-  color: var(--color-vm-color);
+  color: var(--color-blue-900);
   line-height: 0;
   background: none;
   outline: none;

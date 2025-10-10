@@ -51,7 +51,7 @@ export const DivSelect = styled.div`
   }
 `;
 export const Label = styled.label`
-  color: var(--color-entegro-900);
+  color: var(--color-blue-900);
   font-weight: 600;
   font-size: 1.3rem;
   line-height: 1.4375em;

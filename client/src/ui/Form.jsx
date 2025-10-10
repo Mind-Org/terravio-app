@@ -91,7 +91,7 @@ const Form = styled.form`
       padding: 2.4rem 4rem;
 
       /* Box */
-      background-color: var(--color-grey-0);
+      background-color: rgba(122, 168, 248, 0.5);
       border: solid 2px var(--color-grey-400);
       box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
       border-radius: var(--border-radius-md);

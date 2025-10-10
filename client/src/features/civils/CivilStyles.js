@@ -296,7 +296,7 @@ export const RFIHeading = styled.h1`
     css`
       font-size: 1.3rem;
       font-weight: 500;
-      color: var(--color-vm-color);
+      color: var(--color-blue-900);
     `}
   ${(props) =>
     props.as === "h4" &&
@@ -365,7 +365,7 @@ export const RFICardStackRight = styled.div`
   a {
     svg {
       font-size: 2rem;
-      color: var(--color-vm-color);
+      color: var(--color-blue-900);
     }
   }
   button:focus {
@@ -373,7 +373,7 @@ export const RFICardStackRight = styled.div`
   }
   button:has(svg) {
     font-size: 2rem;
-    color: var(--color-vm-color);
+    color: var(--color-blue-900);
     line-height: 0;
     border: none;
     background: none;
@@ -393,7 +393,7 @@ export const ToggleSwitchElement = styled.div`
     border: none;
     cursor: pointer;
     font-size: 1rem;
-    color: var(--color-vm-color);
+    color: var(--color-blue-900);
   }
 `;
 
@@ -541,7 +541,7 @@ export const FileIcon = styled.span`
   svg {
     width: 20px;
     height: 20px;
-    color: var(--color-vm-color);
+    color: var(--color-blue-900);
   }
 `;
 
@@ -571,7 +571,7 @@ export const DownloadItem = styled.a`
 `;
 export const DownloadIcon = styled(HiOutlineCloudDownload)`
   font-size: 24px;
-  color: var(--color-vm-color);
+  color: var(--color-blue-900);
 `;
 
 export const DownloadButton = styled.button`

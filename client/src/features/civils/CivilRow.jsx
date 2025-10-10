@@ -323,7 +323,7 @@ function CivilRow({ civil, domainMap }) {
                       <RiToggleFill
                         size={20}
                         style={{
-                          color: "var(--color-vm-color)",
+                          color: "var(--color-blue-900)",
                           fontWeight: "strong",
                         }}
                       />
@@ -334,7 +334,7 @@ function CivilRow({ civil, domainMap }) {
                       <RiToggleFill
                         size={20}
                         style={{
-                          color: "var(--color-vm-color)",
+                          color: "var(--color-blue-900)",
                           fontWeight: "strong",
                         }}
                       />
@@ -344,7 +344,7 @@ function CivilRow({ civil, domainMap }) {
                       <span>Not-Assigned</span>
                       <RiToggleLine
                         size={20}
-                        style={{ color: "var(--color-vm-color)" }}
+                        style={{ color: "var(--color-blue-900)" }}
                       />
                     </>
                   )}

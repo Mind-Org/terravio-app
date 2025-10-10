@@ -14,7 +14,7 @@ const ButtonIcon = styled.button`
   & svg {
     width: 2.2rem;
     height: 2.2rem;
-    color: var(--color-vm-color);
+    color: var(--color-blue-900);
   }
 `;
 

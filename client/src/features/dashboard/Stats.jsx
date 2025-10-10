@@ -127,12 +127,12 @@ function Stats({ civilsStatus }) {
       {/* Special row for JobPack Count */}
       <JobPackStat>
         <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
-          <IoSpeedometerOutline size={48} color="var(--color-vm-color)" />
+          <IoSpeedometerOutline size={48} color="var(--color-blue-900)" />
           <h5
             style={{
               fontSize: "1.6rem",
               textTransform: "uppercase",
-              color: "var(--color-vm-color)",
+              color: "var(--color-blue-900)",
             }}
           >
             JobPack Count

@@ -102,7 +102,7 @@ const Heading = styled.h1`
       font-size: 1.8rem;
       font-weight: 600;
       text-align: center;
-
+      color: var(--color-grey-0);
       @media (max-width: ${media.md}) {
         font-size: 1.6rem;
       }

@@ -43,7 +43,7 @@ const sizes = {
 const variations = {
   primary: css`
     color: var(--color-brand-50);
-    background-color: var(--color-entegro-900);
+    background-color: var(--color-blue-900);
 
     &:disabled {
       background-color: var(--color-grey-300) !important;
@@ -81,7 +81,7 @@ const variations = {
   `,
 
   geoloc: css`
-    color: var(--color-entegro-900);
+    color: var(--color-blue-900);
     background-color: transparent;
     border: none;
     outline: none;
@@ -103,6 +103,7 @@ const Button = styled.button`
     props.type === "login-form" &&
     css`
       border-radius: 100px;
+      border: solid 2px var(--color-grey-0);
     `}
 `;
 

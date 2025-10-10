@@ -47,7 +47,7 @@ export const GeoLocationIcon = styled.div`
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--color-entegro-900);
+  color: var(--color-blue-900);
   font-size: 1.4rem;
 `;
 

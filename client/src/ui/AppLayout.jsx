@@ -18,11 +18,11 @@ const StyledAppLayout = styled.div`
 `;
 
 const Main = styled.main`
-  background-color: var(--color-grey-50);
+  background-color: var(--color-blue-100);
   padding: 2rem 2.8rem 3.4rem;
   overflow: scroll;
   overflow-x: hidden;
-  border: solid 2px var(--color-vm-color);
+  border: solid 2px var(--color-blue-900);
   border-right: none;
   border-bottom: none;
 
@@ -53,14 +53,14 @@ const ContentInner = styled.div`
 `;
 
 const Footer = styled.footer`
-  background-color: var(--color-grey-50);
+  background-color: var(--color-blue-100);
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 0.5rem;
   height: 40px;
   font-size: 0.95rem;
-  color: var(--color-entegro-900);
+  color: var(--color-blue-900);
   border-top: 1px solid var(--color-grey-200);
 `;
 function AppLayout() {

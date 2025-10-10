@@ -44,30 +44,14 @@ const Img = styled.img`
   vertical-align: middle;
 `;
 
-const HrDivider = styled.hr`
-  margin: 0px 10px;
-  flex-shrink: 0;
-  border-width: 0px thin 0px 0px;
-  border-style: solid;
-  border-color: rgba(110, 109, 109, 0.12);
-  height: auto;
-  align-self: stretch;
-`;
-
 function Logo({ location }) {
   const { isDarkMode } = useDarkMode();
 
   return (
     <StyledLogo $location={location}>
       <Link to="/">
-        <Img
-          src="/ENTEGRO-LOGO-RGB-2.png"
-          alt="Logo"
-          $isDarkMode={isDarkMode}
-        />
+        <Img src="/terravio_logo.png" alt="Logo" $isDarkMode={isDarkMode} />
       </Link>
-      <HrDivider />
-      <Img src="/Virgin_Media.svg" alt="Logo" $isDarkMode={isDarkMode} />
     </StyledLogo>
   );
 }

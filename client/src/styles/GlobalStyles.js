@@ -18,7 +18,7 @@ const GlobalStyles = createGlobalStyle`
 
             --color-grey-no-status: #6c757d;
 
-            --color-grey-monday: #eceff8;
+            --color-grey-monday: #e2e9ff;
             
             --color-entegro-900: #C41188;
             

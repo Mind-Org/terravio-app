@@ -51,9 +51,7 @@ export const ModalContent = styled.div`
   }
 
   &::-webkit-scrollbar-thumb {
-    background-color: var(
-      --color-entegro-900
-    ); /* Gradient color for the thumb */
+    background-color: var(--color-blue-900); /* Gradient color for the thumb */
     border-radius: 20px; /* Add curve to the thumb */
     border: 2px solid var(--color-grey-100); /* Border for better visibility */
   }

@@ -52,7 +52,7 @@ function Header() {
       <LeftSection>
         <ResponsiveLogo type="header_logo">
           <Logo location="header" />
-          <Heading as="h1">Entegro Civil Works Manager</Heading>
+          <Heading as="h1">Terravio Manager</Heading>
         </ResponsiveLogo>
       </LeftSection>
       <RightSection>

@@ -13,7 +13,7 @@ const StyledTable = styled.div`
     props.type === "card-normal" &&
     css`
       font-size: 1.4rem;
-      background-color: var(--color-grey-50);
+      background-color: var(--color-blue-100);
       border-radius: 7px;
       overflow: hidden;
       display: flex;
@@ -209,7 +209,7 @@ const StyledBody = styled.section`
 `;
 
 const Footer = styled.footer`
-  background-color: var(--color-grey-50);
+  background-color: var(--color-blue-100);
   display: flex;
   justify-content: center;
   padding: 0.5rem;
