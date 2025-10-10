@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "kduque@terravio.ie",
+      "password": "111124@e",
+      "firstName": "Kean",
+      "lastName": "Duque",
+      "createdAt": "2025-01-15T08:30:00Z",
+      "lastLogin": "2025-04-12T14:45:22Z"
+    },
+    {
+      "id": 2,
+      "email": "eelmido@terravio.ie",
+      "password": "password123",
+      "firstName": "Erano",
+      "lastName": "Elmido",
+      "createdAt": "2025-02-03T11:20:00Z",
+      "lastLogin": "2025-04-13T09:12:37Z"
+    },
+    {
+      "id": 5,
+      "email": "hagarwal@terravio.ie",
+      "password": "terravioVc6&l",
+      "firstName": "Hardik",
+      "lastName": "Agarwal",
+      "createdAt": "2025-04-22T11:20:00Z",
+      "lastLogin": "2025-04-13T09:12:37Z"
+    }
+  ]
+}

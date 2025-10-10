@@ -160,7 +160,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Improved the dashboard counter table with border-shadow for better visual hierarchy.
 - Refined the Login Page layout for better mobile responsiveness.
 - Enhanced the Sidebar mobile view with a visible logo.
-- The Entegro logo is now clickable and redirects to the main app.
+- The Terravio logo is now clickable and redirects to the main app.
 
 ---
 
@@ -314,7 +314,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Changed
 
-- Added 12 new users with passwords to entegro_user.json for Cost Tracker login
+- Added 12 new users with passwords to Terravio_user.json for Cost Tracker login
 - Updated Civils crew data in data-vm-mapping
 - Added 3 more Civils crew entries
 - Included tasks with job_pack_id_status of 9 (Complete), 5 (Works Scheduled), or 7 (WIP)

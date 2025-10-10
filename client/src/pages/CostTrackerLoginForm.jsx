@@ -6,7 +6,7 @@ import FormRowVertical from "../ui/FormRowVertical";
 import { InputLogin } from "../ui/Input";
 import SpinnerMini from "../ui/SpinnerMini";
 import Heading from "../ui/Heading";
-import usersData from "../data/entegro_user.json";
+import usersData from "../data/terravio_user.json";
 
 const LoginLayout = styled.div`
   padding: 2rem;

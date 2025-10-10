@@ -137,3 +137,4 @@ client/Dockerfile
 client/vite.config.js
 client/bundle-report.html
 client/.env.production
+.vercel

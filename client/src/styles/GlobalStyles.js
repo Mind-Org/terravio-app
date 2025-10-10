@@ -20,7 +20,7 @@ const GlobalStyles = createGlobalStyle`
 
             --color-grey-monday: #e2e9ff;
             
-            --color-entegro-900: #C41188;
+            --color-terravio-900: #2b559cff;
             
 
 
@@ -117,7 +117,7 @@ const GlobalStyles = createGlobalStyle`
 
             --color-grey-monday: #000000; //added from light
             
-            --color-entegro-900: #C41188; //added from light
+            --color-terravio-900: #2b559cff; //added from light
             
             --color-sky-100: #609cd4; //added from light
 

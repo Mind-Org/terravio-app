@@ -505,7 +505,7 @@ function CivilRow({ civil, domainMap }) {
                             </div>
                             <div>{qc.crew_lead || "N/A"}</div>
                             <div>
-                              <strong>Entegro Supervisor Name:</strong>
+                              <strong>Supervisor Name:</strong>
                             </div>
                             <div>{qc.ent_supervisor_name || "N/A"}</div>
                             <div>

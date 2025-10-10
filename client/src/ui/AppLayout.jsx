@@ -84,7 +84,7 @@ function AppLayout() {
             </ContentInner>
           </ContentWrapper>
           <Footer>
-            © {copyrightYear} Entegro Web App. Version {APP_VERSION}
+            © {copyrightYear} Terravio Web App. Version {APP_VERSION}
           </Footer>
         </Container>
       </Main>

@@ -6,7 +6,7 @@ const statusStyles = {
   pending_supervisor_review: "var(--color-orange-900)", // Status ID 2
   pending_license_approval: "var(--color-yellow-300)", // Status ID 3
   ready_to_proceed: "var(--color-blue-700)", // Status ID 4
-  works_scheduled: "var(--color-entegro-900)", // Status ID 5
+  works_scheduled: "var(--color-terravio-900)", // Status ID 5
   on_hold: "var(--color-grey-400)", // Status ID 6
   wip: "var(--color-indigo-800)", // Status ID 7
   complete_pending_reinstatement: "var(--color-green-400)", // Status ID 8

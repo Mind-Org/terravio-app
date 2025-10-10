@@ -169,7 +169,7 @@ function StatusChart({ rfis }) {
 
   return (
     <ChartBox>
-      <Heading as="h3">Status Entegro by %</Heading>
+      <Heading as="h3">Status Terravio by %</Heading>
       <ResponsiveContainer width="100%" height={240}>
         <PieChart>
           <Pie

@@ -136,9 +136,9 @@ export const statusColors = {
   8: "var(--color-green-400)", // Complete pending reinstatement (Green 400)
   9: "var(--color-green-pure)", // Complete (Green Pure)
   // 10: "var(--color-gold-pure)", // Pending supervisor approval (Gold)
-  11: "var(--color-red-pure)", // Works Entegro rejected (Red Pure)
-  12: "var(--color-blue-300)", // Works Entegro approved - as submitted (Blue 300)
-  13: "var(--color-violet-pure)", // Works Entegro approved - Adjusted measure (Violet)
+  11: "var(--color-red-pure)", // Works Terravio rejected (Red Pure)
+  12: "var(--color-blue-300)", // Works Terravio approved - as submitted (Blue 300)
+  13: "var(--color-violet-pure)", // Works Terravio approved - Adjusted measure (Violet)
   14: "var(--color-red-700)", // Works VM rejected (Red 700)
   15: "var(--color-pink-pure)", // Works VM approved (Pink)
   16: "var(--color-brown-pure)", // Commercially approved (Brown)
@@ -171,11 +171,11 @@ export const getColorCivilStatus = (status) => {
     // case 10:
     //   return "var(--color-gold-pure)"; // Pending supervisor approval
     case 11:
-      return statusColors[11]; // Works Entegro rejected
+      return statusColors[11]; // Works Terravio rejected
     case 12:
-      return statusColors[12]; // Works Entegro approved - as submitted
+      return statusColors[12]; // Works Terravio approved - as submitted
     case 13:
-      return statusColors[13]; // Works Entegro approved - Adjusted measure
+      return statusColors[13]; // Works Terravio approved - Adjusted measure
     case 14:
       return statusColors[14]; // Works VM rejected
     case 15:
