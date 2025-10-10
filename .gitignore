@@ -73,12 +73,12 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
-# .env
-# .env.development.local
-# .env.test.local
-# .env.production.local
-# .env.production
-# .env.local
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+.env.local
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -130,11 +130,11 @@ dist
 .yarn/install-state.gz
 .pnp.*
 
-# docker-compose.yml
-# client/.env
-# server/.env
-# client/Dockerfile
-# client/vite.config.js
-# client/bundle-report.html
-# client/.env.production
+docker-compose.yml
+client/.env
+server/.env
+client/Dockerfile
+client/vite.config.js
+client/bundle-report.html
+client/.env.production
 .vercel
