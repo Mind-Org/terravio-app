@@ -6,10 +6,77 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ## 📦 Version [8.0.0] – 2025-10-08
 
+### 🚀 Highlights
+
+- Introduced **SLD – Single Line Diagram**, a major new module for visualizing network dependencies.
+- Integrated **interactive charts** (Bar & Pie) using **Google Charts** for network monitoring.
+- Enhanced **cabling status visuals** with dynamic colors, line widths, and legends.
+- Added **dependency-aware layouts** with improved navigation, loading indicators, and user interaction.
+
+---
+
 ### ➕ Added
 
-- **SLD - Single Line Diagram**
-- other details to be followed...
+- **SLD – Single Line Diagram**
+
+  - Initial release and ongoing development for **network-dependency visualization pages**.
+
+  - **Feature Enhancements and Priorities:**
+
+    1. Added background highlight for edges that have dependencies
+    2. Added `map_url` field for SLD network data
+    3. Implemented loading **spinner** for network segments
+    4. Enabled redirect to a **new tab** when viewing Network Segment Dependencies
+    5. Added **SLD Bar Charts** using **Google Charts** to monitor network dependencies
+    6. Enhanced **table views** with additional columns similar to React Table Grid
+    7. Implemented **Dependency Toggle** for showing/hiding networks
+    8. Added **Loading Bar** indicator
+    9. Updated **edge symbols** with dotted/dashed lines for edges containing dependencies
+    10. Added **Legends** for edges and dependency states
+
+  - **Hook Update:**
+
+    - Modified `useMoveBack` hook to handle keyboard shortcuts (`Escape` and `Backspace`) when navigating back from **Fibre Duct**, **Chambers**, and **Blockages** pages.
+
+  - **SLD Development using Actual Data:**
+
+    - Created actual queries for `splice_closures` and `feeder_cables`.
+    - Added **zoom and focus** on parent nodes with maximum sub-child nodes.
+    - Added **search filter** for labels with zoom and animation transitions.
+
+  - **Cabling Status and Color Enhancements:**
+
+    - Implemented error handling using optional chaining (`?.`) for `olt_name` during import processes.
+    - Centralized `getDisplayValue` logic into a helper function for retrieving coded values from ArcGIS metadata (`apiDomainMapMetaData.js`).
+    - Defined color assignments and edge widths for **feeder cables** based on `cabling_status`:
+      - Status `1, 4, 6, 8, 9, 10` → edge width **15** (bolded)
+      - Status `5 (Complete)` → edge width **10**
+    - Added **event trigger** for edges:
+      - Clicking an edge opens detailed **Network Dependencies** in a new or shared tab (`SLDTrackerWindow`).
+    - Improved **edge backgrounds** and **layout styling** for enhanced SLD visualization.
+
+  - **Dashboard Enhancements:**
+
+    - Developed **SLD View Dashboard** integrating **Google Bar Charts** and **Pie Charts**.
+    - Enhanced visualization and performance of SLD views.
+
+  - **Build Change Request Integration:**
+
+    - Integrated the **Build Change Request** endpoint:  
+      [`FeatureServer/0`](https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VM_Build_Managment_V2/FeatureServer/0) ✅
+      - Includes support for child layers with attachments:  
+        [`FeatureServer/1`](https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VM_Build_Managment_V2/FeatureServer/1)
+      - Layout modeled after **Fibre Duct Tracker**:  
+        `http://localhost:5173/fibre_ducts/144-PIA024-ID1`
+
+  - **Network Building and Legends:**
+    - Utilized **vis-network** to construct and visualize network relationships.
+    - Added **legends** based on:
+      - `cabling_status` for **feeder_cables**
+      - `reel_ends` for **splice_closures**
+    - Example Endpoints:
+      - **Edge (Feeder Cable):** `VMK_DES_OLT209_Feeder_Cable`
+      - **Node (Splice Closure):** `VMK_DES_OLT209_Splice_Closure`
 
 ## 📦 Version [7.2.0] – 2025-09-18
 
@@ -160,7 +227,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Improved the dashboard counter table with border-shadow for better visual hierarchy.
 - Refined the Login Page layout for better mobile responsiveness.
 - Enhanced the Sidebar mobile view with a visible logo.
-- The Terravio logo is now clickable and redirects to the main app.
+- The company logo is now clickable and redirects to the main app.
 
 ---
 
@@ -314,7 +381,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ### Changed
 
-- Added 12 new users with passwords to Terravio_user.json for Cost Tracker login
+- Added 12 new users with passwords to company_user.json for Cost Tracker login
 - Updated Civils crew data in data-vm-mapping
 - Added 3 more Civils crew entries
 - Included tasks with job_pack_id_status of 9 (Complete), 5 (Works Scheduled), or 7 (WIP)

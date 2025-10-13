@@ -1,10 +1,15 @@
-# Terravio Management Application
+# GeoProject Systems
 
 ## Overview
 
-- **Version:** 7.2.0
-- **Description:** Terravio Manager is a React application built with Vite. It provides tracking and management features for civil works, designed specifically for the Terravio Design & Engineering Team. The application integrates ArcGIS for advanced geospatial visualization and FME automation for streamlined data processing.
-- **App URL:** [VM Web App](https://vm-civils.terravio.net/)
+- **Version:** 1.0.0
+- **Description:** We build spatially-enabled project management systems that help engineering and utility teams plan, monitor, and deliver infrastructure efficiently
+
+GeoProject Systems provides custom GIS, project management, and web application solutions for infrastructure, telecom, and engineering companies in Ireland.
+
+We specialize in integrating spatial data, field operations, and reporting tools into unified digital platforms that streamline project delivery.
+
+- **App URL:** [VM Web App](https://geoproject-system.com/)
 
 ## Features
 
@@ -259,7 +264,77 @@
 
 9.  **SLD Page (Single Line Diagram)**
 
-    - Development In-Progress...
+    The **SLD (Single Line Diagram)** module introduces an interactive network visualization feature focused on **network dependencies**, **build change requests**, and **real-time cabling status** tracking. This is a major addition in version **8.0.0**.
+
+    #### Overview
+
+    - Visualizes relationships between network components such as **Feeder Cables** and **Splice Closures**.
+    - Provides dependency mapping with interactive edges, charts, and detailed dashboards.
+    - Built using **vis-network**, **Google Charts**, and integrated with ArcGIS service endpoints.
+
+    #### Key Features
+
+    - **Dependency Visualization**
+
+      - Highlights edges that have dependencies.
+      - Dotted or dashed lines represent edges containing dependent relationships.
+      - Adds background color and legends for quick dependency identification.
+      - Supports toggling visibility of dependency networks (Show/Hide).
+
+    - **Interactive UI Enhancements**
+
+      - Spinner and loading bar for network segment loading states.
+      - Opens **Network Segment Dependency Details** in a new browser tab when selected.
+      - Implements keyboard shortcuts (`Escape` and `Backspace`) via the updated `useMoveBack` hook to return to previous pages (Fibre Ducts, Chambers, Blockages).
+
+    - **Network Data & Actual Integration**
+
+      - Fetches live network data from ArcGIS endpoints for:
+        - `splice_closures`
+        - `feeder_cables`
+      - Auto-zooms and focuses on parent nodes with the highest number of sub-children.
+      - Search filter for node labels with zoom and animated navigation.
+
+    - **Cabling Status & Color Logic**
+
+      - Assigns cable colors and widths dynamically based on `cabling_status`:
+        - Status **1, 4, 6, 8, 9, 10** → bold edge width **15**
+        - Status **5 (Complete)** → edge width **10**
+      - Adds event triggers for edge clicks to open **Network Dependency Details** in a new or shared tab (`SLDTrackerWindow`).
+      - Includes error handling using optional chaining (`?.`) for missing data fields (e.g., `olt_name`).
+      - Centralized `getDisplayValue` helper for mapping coded values from ArcGIS metadata (`apiDomainMapMetaData.js`).
+
+    - **Dashboard & Charts**
+
+      - Integrated **Google Bar Charts** and **Pie Charts** for visual monitoring of network dependencies.
+      - Displays overall build progress and dependency health metrics.
+      - Enhanced SLD Views with optimized layout and performance.
+
+    - **Build Change Request Integration**
+
+      - Reads Build Change Request data from:
+        [`FeatureServer/0`](https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VM_Build_Managment_V2/FeatureServer/0)
+      - Includes support for child layers with attachments:
+        [`FeatureServer/1`](https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VM_Build_Managment_V2/FeatureServer/1)
+      - Layout modeled after **Fibre Duct Tracker**:  
+        `http://localhost:5173/fibre_ducts/144-PIA024-ID1`
+
+    - **Network Building & Legends**
+      - Constructed using **vis-network** for real-time graph rendering.
+      - Legends are automatically generated for:
+        - `cabling_status` (Feeder Cables)
+        - `reel_ends` (Splice Closures)
+      - Example Endpoints:
+        - **Edge (Feeder Cable):**  
+          `VMK_DES_OLT209_Feeder_Cable`  
+          [https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VMK_DES_OLT209_Feeder%20Cable/FeatureServer](https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VMK_DES_OLT209_Feeder%20Cable/FeatureServer)
+        - **Node (Splice Closures):**  
+          `VMK_DES_OLT209_Splice_Closures`  
+          [https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VMK_DES_OLT209_Splice%20Closures/FeatureServer](https://services9.arcgis.com/wmCrRmttiU5vg4gd/arcgis/rest/services/VMK_DES_OLT209_Splice%20Closures/FeatureServer)
+
+    #### Development Status
+
+    - The SLD feature is in **active development**, with ongoing enhancements for dashboard analytics, dependency mapping, and visual improvements.
 
 10. **User Account Page**
 
@@ -594,7 +669,7 @@ Note: for adding secured domain like https://
 
     ```sh
     ssh kean@192.168.1.150
-    cd terravio-app
+    cd geoproject-app
     git fetch
     git pull
     sudo docker-compose build --no-cache
@@ -613,7 +688,7 @@ Note: for adding secured domain like https://
 
 - Local: [http://localhost:5173/](http://localhost:5173/)
 - Deployment:
-  - [https://vm-civils.terravio.net/](https://vm-civils.terravio.net/)
+  - [https://geoproject-system.com/](https://geoproject-system.com/)
   - [http://192.168.1.150:3052/](http://192.168.1.150:3052/)
 
 ## License
@@ -622,4 +697,4 @@ GNU General Public License v3, 29 June 2007
 
 ## Contact
 
-**Terravio - Development Team**
+**geoproject - Development Team**

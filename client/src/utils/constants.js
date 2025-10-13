@@ -1,4 +1,4 @@
-export const APP_VERSION = "v7.2.0";
+export const APP_VERSION = "v8.0.0";
 
 export const MAIN_POLYGON_BOUNDARY = "VMK_Civils_Status_Boundary/FeatureServer";
 export const BUILD_CHANGE_REQUEST = "VM_Build_Managment_V2/FeatureServer";
