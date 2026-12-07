@@ -9,7 +9,7 @@ GeoProject Systems provides custom GIS, project management, and web application 
 
 We specialize in integrating spatial data, field operations, and reporting tools into unified digital platforms that streamline project delivery.
 
-- **App URL:** [Terravio Web App]([https://terravio-frontend.onrender.com/])
+- **App URL:** [Terravio Web App](https://terravio-frontend.onrender.com/)
 
 ## Features
 
@@ -688,7 +688,7 @@ Note: for adding secured domain like https://
 
 - Local: [http://localhost:5173/](http://localhost:5173/)
 - Deployment:
-  - [https://terravio-frontend.onrender.com/]([https://terravio-frontend.onrender.com/])
+  - [https://terravio-frontend.onrender.com/](https://terravio-frontend.onrender.com/)
   - [http://192.168.1.150:3052/](http://192.168.1.150:3052/)
 
 ## License
